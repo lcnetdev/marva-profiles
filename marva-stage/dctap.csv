@@ -389,6 +389,7 @@ lc:RT:Analog:Work,BIBFRAME Work,bf:Work,bf:expressionOf,Expression of [search fo
 ,,,bf:relation,Search related work/series,FALSE,TRUE,bnode,,lc:RT:RelWorkLookup,,,,,,,"https://staff.loc.gov/wikis/display/BP2/Marva+cataloging+updates#Marvacatalogingupdates-Hubs(240;X00,X10,X11with$t;X30)"
 ,,,bf:relation,Input transcribed series,FALSE,TRUE,bnode,,lc:RT:SeriesHub,,,,,,bf:Relation,"https://staff.loc.gov/wikis/display/BP2/Marva+cataloging+updates#Marvacatalogingupdates-Series(490,8XX)"
 ,,,bf:hasInstance,Add BIBFRAME Instance,FALSE,TRUE,bnode,,lc:RT:Analog:Instance,,,,,,,
+,,,bf:relation,Add Related Music Work,,,bnode,,lc:RT:RelWorkExpressionLookup,,,,,,,
 lc:RT:AppliesTo,Applies to,bflc:AppliesTo,rdfs:label,Applies to,FALSE,TRUE,literal,,,,,,,,,
 lc:RT:Audience,Intended Audience,bf:IntendedAudience,owl:sameAs,Lookup,FALSE,TRUE,,,,http://preprod.id.loc.gov/vocabulary/maudience|http://preprod.id.loc.gov/authorities/demographicTerms,IRIstem,,,,,
 ,,,bf:source,Source,FALSE,TRUE,,,,http://id.loc.gov/vocabulary/subjectSchemes,IRIstem,,lcdgt,http://id.loc.gov/vocabulary/subjectSchemes/lcdgt,bf:Source,
