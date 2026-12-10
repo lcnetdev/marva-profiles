@@ -1,6 +1,6 @@
 [
   {
-    "id": "a050568e-415a-4d45-a207-838200f86b30",
+    "id": "49ea2d35-3975-4a79-8137-3dc5acab2db0",
     "name": "BIBFRAME 2.0 Moving Image",
     "configType": "profile",
     "json": {
@@ -4503,14 +4503,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.097Z",
-      "updateDate": "2026-12-03T19:36:01.097Z"
+      "createDate": "2026-12-10T13:19:58.010Z",
+      "updateDate": "2026-12-10T13:19:58.010Z"
     },
-    "created": "2026-12-03T19:36:01.097Z",
-    "modified": "2026-12-03T19:36:01.097Z"
+    "created": "2026-12-10T13:19:58.010Z",
+    "modified": "2026-12-10T13:19:58.010Z"
   },
   {
-    "id": "1cac3b09-4aaa-45b5-9532-227e3f20b653",
+    "id": "766acd54-8331-4770-ba29-3af7bac96b56",
     "name": "BIBFRAME 2.0 Admin Metadata",
     "configType": "profile",
     "json": {
@@ -5039,14 +5039,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.099Z",
-      "updateDate": "2026-12-03T19:36:01.099Z"
+      "createDate": "2026-12-10T13:19:58.013Z",
+      "updateDate": "2026-12-10T13:19:58.013Z"
     },
-    "created": "2026-12-03T19:36:01.099Z",
-    "modified": "2026-12-03T19:36:01.099Z"
+    "created": "2026-12-10T13:19:58.013Z",
+    "modified": "2026-12-10T13:19:58.013Z"
   },
   {
-    "id": "6807b1d7-5ebc-48b3-9b36-63121de34ebe",
+    "id": "3538f69c-1189-4ffd-9010-69e3adbc566e",
     "name": "BIBFRAME 2.0 Agents",
     "configType": "profile",
     "json": {
@@ -7421,14 +7421,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.110Z",
-      "updateDate": "2026-12-03T19:36:01.110Z"
+      "createDate": "2026-12-10T13:19:58.035Z",
+      "updateDate": "2026-12-10T13:19:58.035Z"
     },
-    "created": "2026-12-03T19:36:01.110Z",
-    "modified": "2026-12-03T19:36:01.110Z"
+    "created": "2026-12-10T13:19:58.035Z",
+    "modified": "2026-12-10T13:19:58.035Z"
   },
   {
-    "id": "d3fe129e-2f02-4c31-910e-dc37692f6645",
+    "id": "fabf045b-bc69-4a29-b9e9-ea5473753d74",
     "name": "BIBFRAME 2.0 RWO",
     "configType": "profile",
     "json": {
@@ -8410,14 +8410,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.117Z",
-      "updateDate": "2026-12-03T19:36:01.117Z"
+      "createDate": "2026-12-10T13:19:58.040Z",
+      "updateDate": "2026-12-10T13:19:58.040Z"
     },
-    "created": "2026-12-03T19:36:01.117Z",
-    "modified": "2026-12-03T19:36:01.117Z"
+    "created": "2026-12-10T13:19:58.040Z",
+    "modified": "2026-12-10T13:19:58.040Z"
   },
   {
-    "id": "65ddcfc8-8720-42db-9e08-1adce610cf7f",
+    "id": "847f4994-0961-43fb-bdaa-33484feed955",
     "name": "BIBFRAME 2.0 Agents Contribution",
     "configType": "profile",
     "json": {
@@ -8646,14 +8646,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.118Z",
-      "updateDate": "2026-12-03T19:36:01.118Z"
+      "createDate": "2026-12-10T13:19:58.041Z",
+      "updateDate": "2026-12-10T13:19:58.041Z"
     },
-    "created": "2026-12-03T19:36:01.118Z",
-    "modified": "2026-12-03T19:36:01.118Z"
+    "created": "2026-12-10T13:19:58.041Z",
+    "modified": "2026-12-10T13:19:58.041Z"
   },
   {
-    "id": "4c584f71-1f46-4904-992f-c3216edfecab",
+    "id": "3a48c4de-5fc8-4a8b-9af9-8fb01c6eeeff",
     "name": "BIBFRAME 2.0 Sound Recording-Analog",
     "configType": "profile",
     "json": {
@@ -13067,14 +13067,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.142Z",
-      "updateDate": "2026-12-03T19:36:01.142Z"
+      "createDate": "2026-12-10T13:19:58.071Z",
+      "updateDate": "2026-12-10T13:19:58.071Z"
     },
-    "created": "2026-12-03T19:36:01.142Z",
-    "modified": "2026-12-03T19:36:01.142Z"
+    "created": "2026-12-10T13:19:58.071Z",
+    "modified": "2026-12-10T13:19:58.071Z"
   },
   {
-    "id": "f41c462a-f14e-4b78-9b80-bc5831208fc8",
+    "id": "2277c937-06d3-459a-906f-2e0aa18f0d43",
     "name": "BIBFRAME 2.0 Cartographic TEST",
     "configType": "profile",
     "json": {
@@ -16793,14 +16793,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.160Z",
-      "updateDate": "2026-12-03T19:36:01.160Z"
+      "createDate": "2026-12-10T13:19:58.117Z",
+      "updateDate": "2026-12-10T13:19:58.117Z"
     },
-    "created": "2026-12-03T19:36:01.160Z",
-    "modified": "2026-12-03T19:36:01.160Z"
+    "created": "2026-12-10T13:19:58.117Z",
+    "modified": "2026-12-10T13:19:58.117Z"
   },
   {
-    "id": "24cdff90-3334-42b1-9d4f-7f92530d863f",
+    "id": "df87a126-fd6b-4550-abc3-f4051c7c4850",
     "name": "BIBFRAME 2.0 Classification",
     "configType": "profile",
     "json": {
@@ -17218,14 +17218,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.162Z",
-      "updateDate": "2026-12-03T19:36:01.162Z"
+      "createDate": "2026-12-10T13:19:58.119Z",
+      "updateDate": "2026-12-10T13:19:58.119Z"
     },
-    "created": "2026-12-03T19:36:01.162Z",
-    "modified": "2026-12-03T19:36:01.162Z"
+    "created": "2026-12-10T13:19:58.119Z",
+    "modified": "2026-12-10T13:19:58.119Z"
   },
   {
-    "id": "f9a1c1ff-2fc7-476f-8994-56346d69836d",
+    "id": "2167d8d1-1584-44e4-b3e3-0cb43a07f303",
     "name": "BIBFRAME 2.0 Form",
     "configType": "profile",
     "json": {
@@ -17355,14 +17355,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.163Z",
-      "updateDate": "2026-12-03T19:36:01.163Z"
+      "createDate": "2026-12-10T13:19:58.120Z",
+      "updateDate": "2026-12-10T13:19:58.120Z"
     },
-    "created": "2026-12-03T19:36:01.163Z",
-    "modified": "2026-12-03T19:36:01.163Z"
+    "created": "2026-12-10T13:19:58.120Z",
+    "modified": "2026-12-10T13:19:58.120Z"
   },
   {
-    "id": "f16e3b3c-b04e-401c-bf17-496cfb05478a",
+    "id": "75da4c61-6baf-4924-bce9-a1531afe0451",
     "name": "Test BF Hub",
     "configType": "profile",
     "json": {
@@ -18156,14 +18156,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.166Z",
-      "updateDate": "2026-12-03T19:36:01.166Z"
+      "createDate": "2026-12-10T13:19:58.140Z",
+      "updateDate": "2026-12-10T13:19:58.140Z"
     },
-    "created": "2026-12-03T19:36:01.166Z",
-    "modified": "2026-12-03T19:36:01.166Z"
+    "created": "2026-12-10T13:19:58.140Z",
+    "modified": "2026-12-10T13:19:58.140Z"
   },
   {
-    "id": "746f39c8-da86-46ed-8f0c-95b145d3deff",
+    "id": "29b83a72-9e61-4d6d-99b9-555843398fd1",
     "name": "BF Hub",
     "configType": "profile",
     "json": {
@@ -19050,14 +19050,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.184Z",
-      "updateDate": "2026-12-03T19:36:01.184Z"
+      "createDate": "2026-12-10T13:19:58.154Z",
+      "updateDate": "2026-12-10T13:19:58.154Z"
     },
-    "created": "2026-12-03T19:36:01.184Z",
-    "modified": "2026-12-03T19:36:01.184Z"
+    "created": "2026-12-10T13:19:58.154Z",
+    "modified": "2026-12-10T13:19:58.154Z"
   },
   {
-    "id": "16164bf1-1db3-464f-b4f0-e99a3aea517b",
+    "id": "aace9937-13fe-40cb-863b-ecef76ad66dc",
     "name": "Original BF (origbf)",
     "configType": "profile",
     "json": {
@@ -24567,14 +24567,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.213Z",
-      "updateDate": "2026-12-03T19:36:01.213Z"
+      "createDate": "2026-12-10T13:19:58.196Z",
+      "updateDate": "2026-12-10T13:19:58.196Z"
     },
-    "created": "2026-12-03T19:36:01.213Z",
-    "modified": "2026-12-03T19:36:01.213Z"
+    "created": "2026-12-10T13:19:58.196Z",
+    "modified": "2026-12-10T13:19:58.196Z"
   },
   {
-    "id": "00ba1b1a-fde1-4804-810f-0f6ba068056e",
+    "id": "22334991-7aa7-49bd-8409-44897f65dc44",
     "name": "BIBFRAME 2.0 Item",
     "configType": "profile",
     "json": {
@@ -25072,14 +25072,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.215Z",
-      "updateDate": "2026-12-03T19:36:01.215Z"
+      "createDate": "2026-12-10T13:19:58.200Z",
+      "updateDate": "2026-12-10T13:19:58.200Z"
     },
-    "created": "2026-12-03T19:36:01.215Z",
-    "modified": "2026-12-03T19:36:01.215Z"
+    "created": "2026-12-10T13:19:58.200Z",
+    "modified": "2026-12-10T13:19:58.200Z"
   },
   {
-    "id": "d2843b64-fe89-430e-8490-91babd48138b",
+    "id": "12798719-6f74-4106-9dde-407a91be167c",
     "name": "BIBFRAME 2.0 Language",
     "configType": "profile",
     "json": {
@@ -25184,14 +25184,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.216Z",
-      "updateDate": "2026-12-03T19:36:01.216Z"
+      "createDate": "2026-12-10T13:19:58.200Z",
+      "updateDate": "2026-12-10T13:19:58.200Z"
     },
-    "created": "2026-12-03T19:36:01.216Z",
-    "modified": "2026-12-03T19:36:01.216Z"
+    "created": "2026-12-10T13:19:58.200Z",
+    "modified": "2026-12-10T13:19:58.200Z"
   },
   {
-    "id": "647ed7f8-7c16-4bbd-aa4f-cc6950302d87",
+    "id": "4d3f6833-67c6-490e-80aa-11be4d45685e",
     "name": "BIBFRAME 2.0 Moving Image-DVD",
     "configType": "profile",
     "json": {
@@ -29784,14 +29784,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.240Z",
-      "updateDate": "2026-12-03T19:36:01.240Z"
+      "createDate": "2026-12-10T13:19:58.228Z",
+      "updateDate": "2026-12-10T13:19:58.228Z"
     },
-    "created": "2026-12-03T19:36:01.240Z",
-    "modified": "2026-12-03T19:36:01.240Z"
+    "created": "2026-12-10T13:19:58.228Z",
+    "modified": "2026-12-10T13:19:58.228Z"
   },
   {
-    "id": "8bed9265-113c-421b-a822-601e0c850e87",
+    "id": "9f89785b-e2b0-4520-9852-1a106c153dad",
     "name": "BIBFRAME 2.0 Monograph",
     "configType": "profile",
     "json": {
@@ -34522,14 +34522,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.266Z",
-      "updateDate": "2026-12-03T19:36:01.266Z"
+      "createDate": "2026-12-10T13:19:58.258Z",
+      "updateDate": "2026-12-10T13:19:58.258Z"
     },
-    "created": "2026-12-03T19:36:01.266Z",
-    "modified": "2026-12-03T19:36:01.266Z"
+    "created": "2026-12-10T13:19:58.258Z",
+    "modified": "2026-12-10T13:19:58.258Z"
   },
   {
-    "id": "2c22e8d1-d328-4ac8-8017-09ff74efbd91",
+    "id": "33f8c466-fc83-4017-9a55-97af9d0b9bc1",
     "name": "BIBFRAME 2.0 Notated Music",
     "configType": "profile",
     "json": {
@@ -38714,14 +38714,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.287Z",
-      "updateDate": "2026-12-03T19:36:01.287Z"
+      "createDate": "2026-12-10T13:19:58.288Z",
+      "updateDate": "2026-12-10T13:19:58.288Z"
     },
-    "created": "2026-12-03T19:36:01.287Z",
-    "modified": "2026-12-03T19:36:01.287Z"
+    "created": "2026-12-10T13:19:58.288Z",
+    "modified": "2026-12-10T13:19:58.288Z"
   },
   {
-    "id": "9cedb10d-5b3f-4b9d-bdf2-8de0caa1b79a",
+    "id": "f2e0b6d7-16a0-4564-bd81-57dffe8ad712",
     "name": "BIBFRAME 2.0 Note",
     "configType": "profile",
     "json": {
@@ -39089,14 +39089,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.290Z",
-      "updateDate": "2026-12-03T19:36:01.290Z"
+      "createDate": "2026-12-10T13:19:58.292Z",
+      "updateDate": "2026-12-10T13:19:58.292Z"
     },
-    "created": "2026-12-03T19:36:01.290Z",
-    "modified": "2026-12-03T19:36:01.290Z"
+    "created": "2026-12-10T13:19:58.292Z",
+    "modified": "2026-12-10T13:19:58.292Z"
   },
   {
-    "id": "9421fdda-88c1-4331-854c-df8edadc7333",
+    "id": "d024e7f7-b27a-456d-930a-6530245eecf5",
     "name": "Prints & Photographs",
     "configType": "profile",
     "json": {
@@ -42537,14 +42537,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.308Z",
-      "updateDate": "2026-12-03T19:36:01.308Z"
+      "createDate": "2026-12-10T13:19:58.315Z",
+      "updateDate": "2026-12-10T13:19:58.315Z"
     },
-    "created": "2026-12-03T19:36:01.308Z",
-    "modified": "2026-12-03T19:36:01.308Z"
+    "created": "2026-12-10T13:19:58.315Z",
+    "modified": "2026-12-10T13:19:58.315Z"
   },
   {
-    "id": "46829c04-5720-47d5-858c-63b161f250a1",
+    "id": "76290e11-a342-4ac9-937d-3d117b7089a0",
     "name": "BIBFRAME 2.0 Publication, Distribution, Manufacturer Activity",
     "configType": "profile",
     "json": {
@@ -42909,14 +42909,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.310Z",
-      "updateDate": "2026-12-03T19:36:01.310Z"
+      "createDate": "2026-12-10T13:19:58.318Z",
+      "updateDate": "2026-12-10T13:19:58.318Z"
     },
-    "created": "2026-12-03T19:36:01.310Z",
-    "modified": "2026-12-03T19:36:01.310Z"
+    "created": "2026-12-10T13:19:58.318Z",
+    "modified": "2026-12-10T13:19:58.318Z"
   },
   {
-    "id": "e5593f5c-c908-4221-8d76-0d1497f457f7",
+    "id": "57068320-88da-4756-bb94-591c6d21d0dd",
     "name": "BIBFRAME 2.0 Rare Materials",
     "configType": "profile",
     "json": {
@@ -46719,14 +46719,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.327Z",
-      "updateDate": "2026-12-03T19:36:01.327Z"
+      "createDate": "2026-12-10T13:19:58.340Z",
+      "updateDate": "2026-12-10T13:19:58.340Z"
     },
-    "created": "2026-12-03T19:36:01.327Z",
-    "modified": "2026-12-03T19:36:01.327Z"
+    "created": "2026-12-10T13:19:58.340Z",
+    "modified": "2026-12-10T13:19:58.340Z"
   },
   {
-    "id": "3a6aa0ea-71bd-4d9d-9bec-6caa4fea4344",
+    "id": "f8765f29-96f5-4e7c-a2ee-543bbc910f36",
     "name": "BIBFRAME 2.0 Related Works and Expressions",
     "configType": "profile",
     "json": {
@@ -47146,14 +47146,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.332Z",
-      "updateDate": "2026-12-03T19:36:01.332Z"
+      "createDate": "2026-12-10T13:19:58.343Z",
+      "updateDate": "2026-12-10T13:19:58.343Z"
     },
-    "created": "2026-12-03T19:36:01.332Z",
-    "modified": "2026-12-03T19:36:01.332Z"
+    "created": "2026-12-10T13:19:58.343Z",
+    "modified": "2026-12-10T13:19:58.343Z"
   },
   {
-    "id": "2e55d17a-c923-4ded-b445-b5a05a297aae",
+    "id": "93dfd8c0-b134-405e-bf21-ed1448bac958",
     "name": "BIBFRAME 2.0 Serial",
     "configType": "profile",
     "json": {
@@ -51892,14 +51892,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.354Z",
-      "updateDate": "2026-12-03T19:36:01.354Z"
+      "createDate": "2026-12-10T13:19:58.374Z",
+      "updateDate": "2026-12-10T13:19:58.374Z"
     },
-    "created": "2026-12-03T19:36:01.354Z",
-    "modified": "2026-12-03T19:36:01.354Z"
+    "created": "2026-12-10T13:19:58.374Z",
+    "modified": "2026-12-10T13:19:58.374Z"
   },
   {
-    "id": "8d4e3900-181f-4806-808b-4056d2ba4e4d",
+    "id": "3279ff3d-5861-4951-9626-83b4ae536b09",
     "name": "BIBFRAME 2.0 Series Information",
     "configType": "profile",
     "json": {
@@ -52205,14 +52205,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.356Z",
-      "updateDate": "2026-12-03T19:36:01.356Z"
+      "createDate": "2026-12-10T13:19:58.376Z",
+      "updateDate": "2026-12-10T13:19:58.376Z"
     },
-    "created": "2026-12-03T19:36:01.356Z",
-    "modified": "2026-12-03T19:36:01.356Z"
+    "created": "2026-12-10T13:19:58.376Z",
+    "modified": "2026-12-10T13:19:58.376Z"
   },
   {
-    "id": "eb85e92f-086f-4c64-aaba-06b0838fd8d5",
+    "id": "de55ebd9-56a4-497b-9545-ef90d0b8c7f1",
     "name": "BIBFRAME 2.0 Sound Recording-Audio CD-R",
     "configType": "profile",
     "json": {
@@ -56625,14 +56625,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.380Z",
-      "updateDate": "2026-12-03T19:36:01.380Z"
+      "createDate": "2026-12-10T13:19:58.404Z",
+      "updateDate": "2026-12-10T13:19:58.404Z"
     },
-    "created": "2026-12-03T19:36:01.380Z",
-    "modified": "2026-12-03T19:36:01.380Z"
+    "created": "2026-12-10T13:19:58.404Z",
+    "modified": "2026-12-10T13:19:58.404Z"
   },
   {
-    "id": "9f6638a4-d633-41a6-bbff-ce86b072a82b",
+    "id": "66e741bb-9607-4b1e-ae31-0228e62fd03b",
     "name": "BIBFRAME 2.0 Sound Recording-Audio Cassette",
     "configType": "profile",
     "json": {
@@ -60934,14 +60934,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.414Z",
-      "updateDate": "2026-12-03T19:36:01.414Z"
+      "createDate": "2026-12-10T13:19:58.434Z",
+      "updateDate": "2026-12-10T13:19:58.434Z"
     },
-    "created": "2026-12-03T19:36:01.414Z",
-    "modified": "2026-12-03T19:36:01.414Z"
+    "created": "2026-12-10T13:19:58.434Z",
+    "modified": "2026-12-10T13:19:58.434Z"
   },
   {
-    "id": "005c54f1-6f38-4850-9db5-6168a10d5a67",
+    "id": "7ad49b2c-ba77-4092-89be-4a7be751f8d7",
     "name": "BIBFRAME 2.0 Sound Recording-Audio CD",
     "configType": "profile",
     "json": {
@@ -65315,14 +65315,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.445Z",
-      "updateDate": "2026-12-03T19:36:01.445Z"
+      "createDate": "2026-12-10T13:19:58.478Z",
+      "updateDate": "2026-12-10T13:19:58.478Z"
     },
-    "created": "2026-12-03T19:36:01.445Z",
-    "modified": "2026-12-03T19:36:01.445Z"
+    "created": "2026-12-10T13:19:58.478Z",
+    "modified": "2026-12-10T13:19:58.478Z"
   },
   {
-    "id": "576fffa6-95e1-449e-86d7-85c81cc2b0ea",
+    "id": "4ef650fa-4357-4e16-b481-e9f0a674f312",
     "name": "BIBFRAME 2.0 Title Information",
     "configType": "profile",
     "json": {
@@ -65848,14 +65848,14 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.450Z",
-      "updateDate": "2026-12-03T19:36:01.450Z"
+      "createDate": "2026-12-10T13:19:58.481Z",
+      "updateDate": "2026-12-10T13:19:58.481Z"
     },
-    "created": "2026-12-03T19:36:01.450Z",
-    "modified": "2026-12-03T19:36:01.450Z"
+    "created": "2026-12-10T13:19:58.481Z",
+    "modified": "2026-12-10T13:19:58.481Z"
   },
   {
-    "id": "57cb21ee-3692-492d-9e96-abac3cd1b01d",
+    "id": "e6f85895-6bf8-458c-816c-6a0305139c05",
     "name": "BIBFRAME 2.0 Topic",
     "configType": "profile",
     "json": {
@@ -68286,10 +68286,10 @@
       }
     },
     "metadata": {
-      "createDate": "2026-12-03T19:36:01.465Z",
-      "updateDate": "2026-12-03T19:36:01.465Z"
+      "createDate": "2026-12-10T13:19:58.493Z",
+      "updateDate": "2026-12-10T13:19:58.493Z"
     },
-    "created": "2026-12-03T19:36:01.465Z",
-    "modified": "2026-12-03T19:36:01.465Z"
+    "created": "2026-12-10T13:19:58.493Z",
+    "modified": "2026-12-10T13:19:58.493Z"
   }
 ]
