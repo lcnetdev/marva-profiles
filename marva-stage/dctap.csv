@@ -1380,6 +1380,7 @@ lc:RT:RelatedWorkExp,Music Related Work,bf:Work,bf:expressionOf,Expression [sear
 lc:RT:RelatedWorkExpression,Music Related Work,bf:Work,bf:expressionOf,Expression [search for a Hub],,,IRI,,,https://preprod-8080.id.loc.gov/resources/hubs/,IRIstem,,,,bf:Hub,
 ,,,rdf:type,Work Type,,,IRI,,,bf:NotatedMusic|bf:Manuscript,picklist,,,,,
 ,,,bf:title,Title,,,bnode,,lc:RT:WorkTitle|lc:RT:Title:VarTitle|lc:RT:ParallelTitle,,,,,,,
+,,,bf:contribution,Primary contribution,,,bnode,,lc:RT:bflc:Agents:PrimaryContribution,,,,,,bf:PrimaryContribution,
 ,,,bf:contribution,Contributors,,,bnode,,lc:RT:Agents:Contribution,,,,,,bf:Contribution,
 ,,,bf:originDate,Date of Work,,,literal,,,,,,,,,
 ,,,bf:ensembleSize,Ensemble size,,,IRI,,,http://id.loc.gov/vocabulary/ensemblesize,IRIstem,,,,bf:EnsembleSize,
