@@ -1396,6 +1396,7 @@ lc:RT:RelatedWorkExpression,Music Related Work,bf:Work,bf:expressionOf,Expressio
 ,,,bf:language,"Language (008 [1st], 041 $a [others])",,true,,,,http://id.loc.gov/vocabulary/languages,IRIstem,,,,bf:Language,
 ,,,bf:accompaniedBy,Language resource (041 $bdefgt),,true,bnode,,lc:RT:LangResource,,,,,,,
 ,,,bf:content,Content type,false,true,,,,http://preprod.id.loc.gov/vocabulary/contentTypes,IRIstem,,text,,bf:Content,
+,,,bf:duration,Duration,,,literal,,,,,,,,,
 ,,,bf:note,Note,,,bnode,,lc:RT:NoteSimple,,,,,,,
 lc:RT:Resolution,Resolution,bf:Resolution,rdfs:label,Resolution,FALSE,TRUE,literal,,,,,,,,,
 lc:RT:Serial:EnumerationAndChronology,Enumeration and chronology,bf:EnumerationAndChronology,bf:firstIssue,Alphanumeric designation of First issue or Part of sequence,FALSE,TRUE,literal,,,,,,,,,
